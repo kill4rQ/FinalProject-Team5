@@ -68,8 +68,8 @@ The notebook uses relative paths such as `data/VehicleEmissions.csv`, so it shou
 
 Update this section before submission so that each member's contribution matches the final report.
 
-- Zhang Senyue — Statistical problem formulation
-- Zhu Yinghe — Data description
-- Li Zhuoxi — Introduction
-- Gao Haoyue — Methodology
+- Zhang Senyue 
+- Zhu Yinghe
+- Li Zhuoxi 
+- Gao Haoyue
 
